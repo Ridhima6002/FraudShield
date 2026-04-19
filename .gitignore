@@ -1,0 +1,42 @@
+# FraudShield - Git Ignore Rules
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+lib/
+lib64/
+
+# Databases (Local SQLite)
+fraudshield.db
+fraudshield.db-shm
+fraudshield.db-wal
+*.db
+*.sqlite3
+
+# Logs
+*.log
+final_full_test.log
+final_verified_system.log
+full_system_test.log
+tests_detailed.log
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Development & Temp
+scratch/
+.DS_Store
+Thumbs.db
+
+# Methodology & Rules
+# Kept by default:
+# guide-docs/
+# gemini.md
+# .project-guide-rule-details/
